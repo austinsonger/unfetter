@@ -1,7 +1,7 @@
 {
     "_meta": {
         "hash": {
-            "sha256": "70dd1d4e9b75fe747b326ef18a07d5ff6c1718527a7a7411148bc36444d6c241"
+            "sha256": "cf804bce3145ac5a4574d2ff48f084aa8e6452ba176453ad2ee7e1a65cc5526a"
         },
         "pipfile-spec": 6,
         "requires": {},
@@ -119,11 +119,12 @@
         },
         "urllib3": {
             "hashes": [
-                "sha256:a68ac5e15e76e7e5dd2b8f94007233e01effe3e50e8daddf69acfd81cb686baf",
-                "sha256:b5725a0bd4ba422ab0e66e89e030c806576753ea3ee08554382c14e685d117b5"
+                "sha256:c90f7a39f716c572c4e3e58509581ebd83f9b59cced005b7db7ad2d22b0db99f",
+                "sha256:cb9bcef5a4b345d5da5d145dc3e30834f58e8018828cbc724d30b4cb7d4d49f1"
             ],
-            "markers": "python_version != '3.3.*' and python_version != '3.2.*' and python_version < '4' and python_version >= '2.6' and python_version != '3.1.*' and python_version != '3.0.*'",
-            "version": "==1.23"
+            "index": "pypi",
+            "markers": "python_version >= '3.9'",
+            "version": "==2.6.0"
         },
         "websocket-client": {
             "hashes": [
